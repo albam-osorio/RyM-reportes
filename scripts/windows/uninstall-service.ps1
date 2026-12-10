@@ -1,5 +1,5 @@
 param(
-    [string]$ServiceName = "RYM Reportes Natura",
+    [string]$ServiceName = "RYM Server",
     [int]$Port = 5085
 )
 

@@ -33,7 +33,7 @@ bld/
 #wwwroot/
 
 # Angular SPA output generated at build/publish time
-src/RymReportes.Web/wwwroot/
+src/Rym.Client/dist/
 
 # Visual Studio 2017 auto generated files
 Generated\ Files/

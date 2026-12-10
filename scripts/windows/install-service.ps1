@@ -1,12 +1,12 @@
 param(
-    [string]$ServiceName = "RYM Reportes Natura",
-    [string]$PublishPath = "C:\Services\RymReportes",
+    [string]$ServiceName = "RYM Server",
+    [string]$PublishPath = "C:\Services\Rym",
     [int]$Port = 5085
 )
 
 $ErrorActionPreference = "Stop"
 
-$exePath = Join-Path $PublishPath "RymReportes.Web.exe"
+$exePath = Join-Path $PublishPath "Rym.Server.exe"
 if (-not (Test-Path $exePath)) {
     throw "No se encontro $exePath. Publique la aplicacion antes de instalar el servicio."
 }
@@ -25,7 +25,7 @@ New-Service `
     -Name $ServiceName `
     -BinaryPathName "`"$exePath`"" `
     -DisplayName $ServiceName `
-    -Description "Genera reportes Natura de eventos RYM para descarga web." `
+    -Description "Servicio server de la plataforma RYM." `
     -StartupType Automatic | Out-Null
 
 $firewallRuleName = "$ServiceName HTTP $Port"

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Rym.Server/Rym.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Rym.Tests/Rym.Tests.csproj" />
+  </Folder>
+</Solution>

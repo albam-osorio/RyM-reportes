@@ -2,19 +2,19 @@
 
 ## 1. Copiar paquete
 
-Descomprime `RymReportes-win-x64.zip` en el servidor.
+Descomprime `Rym-win-x64.zip` en el servidor.
 
 Estructura esperada:
 
 ```text
-C:\Services\RymReportes\
-  RymReportes.Web.exe
+C:\Services\Rym\
+  Rym.Server.exe
   appsettings.Production.json
 ```
 
 ## 2. Revisar configuracion
 
-En `C:\Services\RymReportes\appsettings.Production.json` debe quedar:
+En `C:\Services\Rym\appsettings.Production.json` debe quedar:
 
 ```json
 {
@@ -57,21 +57,21 @@ Despues de cambiar variables de entorno, reinicia el servicio si ya estaba insta
 Abre PowerShell como administrador desde la carpeta donde descomprimiste el paquete y ejecuta:
 
 ```powershell
-.\scripts\install-service.ps1 -PublishPath C:\Services\RymReportes -Port 5085
+.\scripts\install-service.ps1 -PublishPath C:\Services\Rym -Port 5085
 ```
 
 ## 4. Crear o rescatar administrador
 
-Desde `C:\Services\RymReportes`:
+Desde `C:\Services\Rym`:
 
 ```powershell
-.\RymReportes.Web.exe admin create --email admin@empresa.com --name "Administrador"
+.\Rym.Server.exe admin create --email admin@empresa.com --name "Administrador"
 ```
 
 Si un administrador queda bloqueado o sin acceso al correo:
 
 ```powershell
-.\RymReportes.Web.exe admin reset-password --email admin@empresa.com
+.\Rym.Server.exe admin reset-password --email admin@empresa.com
 ```
 
 El comando imprime una contrasena temporal y obliga el cambio al entrar.
